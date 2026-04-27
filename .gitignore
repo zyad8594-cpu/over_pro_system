@@ -1,0 +1,64 @@
+*.log
+.DS_Store
+.env
+.env.backup
+.env.production
+.phpactor.json
+.phpunit.result.cache
+/.fleet
+/.idea
+/.nova
+/.phpunit.cache
+/.vscode
+/.zed
+/auth.json
+/node_modules
+/public/build
+/public/hot
+/public/storage
+/storage/*.key
+/storage/pail
+/vendor
+Homestead.json
+Homestead.yaml
+Thumbs.db
+# بيئة التطبيق - الملفات الحساسة
+.env
+.env.*
+!.env.example
+
+# الاعتمادات (Dependencies)
+/vendor
+/node_modules
+
+# ملفات Laravel المؤقتة والمجمعة
+/storage/*.key
+/bootstrap/cache/
+/public/storage
+/public/build
+/public/hot
+
+# إعدادات بيئات التطوير (IDE)
+/.idea
+/.vscode
+/.fleet
+/.nova
+
+# ملفات نظام التشغيل
+.DS_Store
+Thumbs.db
+
+# ملفات السجلات والتقارير
+*.log
+.phpunit.result.cache
+/.phpunit.cache
+
+# ملفات composer
+composer.phar
+
+# ملفات إضافية قد تظهر
+/.vagrant
+Homestead.json
+Homestead.yaml
+npm-debug.log
+yarn-error.log
